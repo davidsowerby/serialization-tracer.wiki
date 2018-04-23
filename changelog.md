@@ -2,7 +2,25 @@
 # Change Log for serialisation-tracer
 
 
-# [0.1.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-23)
+# [0.1.0.1](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-23)
+
+## Summary
+
+- Gradle / Maven downloads added to Readme
+
+
+## Issues closed
+   None
+
+## Detail
+
+Gradle / Maven downloads added to Readme
+
+
+---
+---
+
+# [0.1.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.1.0.0) (2018-04-23)
 
 ## Summary
 
