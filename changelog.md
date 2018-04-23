@@ -2,7 +2,35 @@
 # Change Log for serialisation-tracer
 
 
-# [0.1.0.1](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-23)
+# [0.2.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-23)
+
+## Summary
+
+- Fix [1](https://github.com/davidsowerby/serialisation-tracer/issues/1) Trap invalid cast to Class and mark as not serialisable
+- Corrected Readme, '<' not showing
+
+
+## Issues closed
+
+### Fixes
+- [1](https://github.com/davidsowerby/serialisation-tracer/issues/1) Cast error
+ 
+
+
+## Detail
+
+Fix [1](https://github.com/davidsowerby/serialisation-tracer/issues/1) Trap invalid cast to Class and mark as not serialisable
+
+
+---
+
+Corrected Readme, '<' not showing
+
+
+---
+---
+
+# [0.1.0.1](https://github.com/davidsowerby/serialisation-tracer/tree/0.1.0.1) (2018-04-23)
 
 ## Summary
 
