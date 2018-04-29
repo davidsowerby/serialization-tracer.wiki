@@ -2,7 +2,31 @@
 # Change Log for serialisation-tracer
 
 
-# [0.2.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-23)
+# [0.3.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-29)
+
+## Summary
+
+- Updated readme
+- Fix [2](https://github.com/davidsowerby/serialisation-tracer/issues/2) AssertionError contains failure description
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated readme
+
+
+---
+
+Fix [2](https://github.com/davidsowerby/serialisation-tracer/issues/2) AssertionError contains failure description
+
+
+---
+---
+
+# [0.2.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.2.0.0) (2018-04-23)
 
 ## Summary
 
