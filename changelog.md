@@ -2,7 +2,25 @@
 # Change Log for serialisation-tracer
 
 
-# [0.3.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-29)
+# [0.3.1.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-29)
+
+## Summary
+
+- Removed surplus space from exception message
+
+
+## Issues closed
+   None
+
+## Detail
+
+Removed surplus space from exception message
+
+
+---
+---
+
+# [0.3.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.3.0.0) (2018-04-29)
 
 ## Summary
 
