@@ -2,7 +2,35 @@
 # Change Log for serialisation-tracer
 
 
-# [0.3.1.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-29)
+# [0.4.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-30)
+
+## Summary
+
+- Fix [4](https://github.com/davidsowerby/serialisation-tracer/issues/4) Accepts SerializedLambda
+- Fixed bintrayUpload (user was mssing from build.gradle).  Updated Kotlin
+
+
+## Issues closed
+
+### Fixes
+- [4](https://github.com/davidsowerby/serialisation-tracer/issues/4) Not handling SerializedLambda
+ 
+
+
+## Detail
+
+Fix [4](https://github.com/davidsowerby/serialisation-tracer/issues/4) Accepts SerializedLambda
+
+
+---
+
+Fixed bintrayUpload (user was mssing from build.gradle).  Updated Kotlin
+
+
+---
+---
+
+# [0.3.1.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.3.1.0) (2018-04-29)
 
 ## Summary
 
