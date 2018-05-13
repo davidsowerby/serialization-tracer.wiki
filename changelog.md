@@ -2,7 +2,25 @@
 # Change Log for serialisation-tracer
 
 
-# [0.4.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-04-30)
+# [0.5.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-05-13)
+
+## Summary
+
+- SerializedLambda was not being detected correctly.  Also improved the logic, so that it captures InvalidClassExceptions correctly.
+
+
+## Issues closed
+   None
+
+## Detail
+
+SerializedLambda was not being detected correctly.  Also improved the logic, so that it captures InvalidClassExceptions correctly.
+
+
+---
+---
+
+# [0.4.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.4.0.0) (2018-04-30)
 
 ## Summary
 
