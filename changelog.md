@@ -2,7 +2,25 @@
 # Change Log for serialisation-tracer
 
 
-# [0.5.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-05-13)
+# [0.6.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-05-21)
+
+## Summary
+
+- Cannot download versions 0.3.1.0, 0.4.0.0, 0.5.0.0  -  try uploading a new version
+
+
+## Issues closed
+   None
+
+## Detail
+
+Cannot download versions 0.3.1.0, 0.4.0.0, 0.5.0.0  -  try uploading a new version
+
+
+---
+---
+
+# [0.5.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.5.0.0) (2018-05-13)
 
 ## Summary
 
