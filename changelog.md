@@ -2,7 +2,25 @@
 # Change Log for serialisation-tracer
 
 
-# [0.6.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-05-21)
+# [0.6.0.1](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-05-24)
+
+## Summary
+
+- Updated Readme
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated Readme
+
+
+---
+---
+
+# [0.6.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.6.0.0) (2018-05-21)
 
 ## Summary
 
@@ -42,20 +60,20 @@ SerializedLambda was not being detected correctly.  Also improved the logic, so 
 
 ## Summary
 
-- Fix [4](https://github.com/davidsowerby/serialisation-tracer/issues/4) Accepts SerializedLambda
+- Fix [4](https://github.com/davidsowerby/serialization-tracer/issues/4) Accepts SerializedLambda
 - Fixed bintrayUpload (user was mssing from build.gradle).  Updated Kotlin
 
 
 ## Issues closed
 
 ### Fixes
-- [4](https://github.com/davidsowerby/serialisation-tracer/issues/4) Not handling SerializedLambda
+- [4](https://github.com/davidsowerby/serialization-tracer/issues/4) Not handling SerializedLambda
  
 
 
 ## Detail
 
-Fix [4](https://github.com/davidsowerby/serialisation-tracer/issues/4) Accepts SerializedLambda
+Fix [4](https://github.com/davidsowerby/serialization-tracer/issues/4) Accepts SerializedLambda
 
 
 ---
@@ -89,7 +107,7 @@ Removed surplus space from exception message
 ## Summary
 
 - Updated readme
-- Fix [2](https://github.com/davidsowerby/serialisation-tracer/issues/2) AssertionError contains failure description
+- Fix [2](https://github.com/davidsowerby/serialization-tracer/issues/2) AssertionError contains failure description
 
 
 ## Issues closed
@@ -102,7 +120,7 @@ Updated readme
 
 ---
 
-Fix [2](https://github.com/davidsowerby/serialisation-tracer/issues/2) AssertionError contains failure description
+Fix [2](https://github.com/davidsowerby/serialization-tracer/issues/2) AssertionError contains failure description
 
 
 ---
@@ -112,20 +130,20 @@ Fix [2](https://github.com/davidsowerby/serialisation-tracer/issues/2) Assertion
 
 ## Summary
 
-- Fix [1](https://github.com/davidsowerby/serialisation-tracer/issues/1) Trap invalid cast to Class and mark as not serialisable
+- Fix [1](https://github.com/davidsowerby/serialization-tracer/issues/1) Trap invalid cast to Class and mark as not serialisable
 - Corrected Readme, '<' not showing
 
 
 ## Issues closed
 
 ### Fixes
-- [1](https://github.com/davidsowerby/serialisation-tracer/issues/1) Cast error
+- [1](https://github.com/davidsowerby/serialization-tracer/issues/1) Cast error
  
 
 
 ## Detail
 
-Fix [1](https://github.com/davidsowerby/serialisation-tracer/issues/1) Trap invalid cast to Class and mark as not serialisable
+Fix [1](https://github.com/davidsowerby/serialization-tracer/issues/1) Trap invalid cast to Class and mark as not serialisable
 
 
 ---
