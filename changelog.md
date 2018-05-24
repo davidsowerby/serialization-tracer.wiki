@@ -1,8 +1,8 @@
 
-# Change Log for serialisation-tracer
+# Change Log for serialization-tracer
 
 
-# [0.6.0.1](https://github.com/davidsowerby/serialisation-tracer/tree/) (2018-05-24)
+# [0.6.0.1](https://github.com/davidsowerby/serialization-tracer/tree/0.6.0.1) (2018-05-24)
 
 ## Summary
 
@@ -20,7 +20,7 @@ Updated Readme
 ---
 ---
 
-# [0.6.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.6.0.0) (2018-05-21)
+# [0.6.0.0](https://github.com/davidsowerby/serialization-tracer/tree/0.6.0.0) (2018-05-21)
 
 ## Summary
 
@@ -38,7 +38,7 @@ Cannot download versions 0.3.1.0, 0.4.0.0, 0.5.0.0  -  try uploading a new versi
 ---
 ---
 
-# [0.5.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.5.0.0) (2018-05-13)
+# [0.5.0.0](https://github.com/davidsowerby/serialization-tracer/tree/0.5.0.0) (2018-05-13)
 
 ## Summary
 
@@ -56,7 +56,7 @@ SerializedLambda was not being detected correctly.  Also improved the logic, so 
 ---
 ---
 
-# [0.4.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.4.0.0) (2018-04-30)
+# [0.4.0.0](https://github.com/davidsowerby/serialization-tracer/tree/0.4.0.0) (2018-04-30)
 
 ## Summary
 
@@ -84,7 +84,7 @@ Fixed bintrayUpload (user was mssing from build.gradle).  Updated Kotlin
 ---
 ---
 
-# [0.3.1.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.3.1.0) (2018-04-29)
+# [0.3.1.0](https://github.com/davidsowerby/serialization-tracer/tree/0.3.1.0) (2018-04-29)
 
 ## Summary
 
@@ -102,7 +102,7 @@ Removed surplus space from exception message
 ---
 ---
 
-# [0.3.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.3.0.0) (2018-04-29)
+# [0.3.0.0](https://github.com/davidsowerby/serialization-tracer/tree/0.3.0.0) (2018-04-29)
 
 ## Summary
 
@@ -126,7 +126,7 @@ Fix [2](https://github.com/davidsowerby/serialization-tracer/issues/2) Assertion
 ---
 ---
 
-# [0.2.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.2.0.0) (2018-04-23)
+# [0.2.0.0](https://github.com/davidsowerby/serialization-tracer/tree/0.2.0.0) (2018-04-23)
 
 ## Summary
 
@@ -154,7 +154,7 @@ Corrected Readme, '<' not showing
 ---
 ---
 
-# [0.1.0.1](https://github.com/davidsowerby/serialisation-tracer/tree/0.1.0.1) (2018-04-23)
+# [0.1.0.1](https://github.com/davidsowerby/serialization-tracer/tree/0.1.0.1) (2018-04-23)
 
 ## Summary
 
@@ -172,7 +172,7 @@ Gradle / Maven downloads added to Readme
 ---
 ---
 
-# [0.1.0.0](https://github.com/davidsowerby/serialisation-tracer/tree/0.1.0.0) (2018-04-23)
+# [0.1.0.0](https://github.com/davidsowerby/serialization-tracer/tree/0.1.0.0) (2018-04-23)
 
 ## Summary
 
