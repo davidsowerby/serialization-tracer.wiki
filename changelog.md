@@ -2,6 +2,24 @@
 # Change Log for serialization-tracer
 
 
+# [0.6.0.2](https://github.com/davidsowerby/serialization-tracer/tree/) (2018-05-24)
+
+## Summary
+
+- Updated Readme - note on original spelling
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated Readme - note on original spelling
+
+
+---
+---
+
 # [0.6.0.1](https://github.com/davidsowerby/serialization-tracer/tree/0.6.0.1) (2018-05-24)
 
 ## Summary
