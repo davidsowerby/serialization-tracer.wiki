@@ -2,7 +2,32 @@
 # Change Log for serialization-tracer
 
 
-# [0.6.0.2](https://github.com/davidsowerby/serialization-tracer/tree/) (2018-05-24)
+# [0.7.0.0](https://github.com/davidsowerby/serialization-tracer/tree/) (2018-05-26)
+
+## Summary
+
+- Fix [7](https://github.com/davidsowerby/serialization-tracer/issues/7) The stacktrace for a non-Serialization exception is logged
+
+
+## Issues closed
+
+### Enhancements
+- [7](https://github.com/davidsowerby/serialization-tracer/issues/7) Log stacktrace for exceptions which are not about Serialization 
+ 
+
+
+## Detail
+
+Fix [7](https://github.com/davidsowerby/serialization-tracer/issues/7) The stacktrace for a non-Serialization exception is logged
+
+- ``SerializationTracer.shouldNotHaveAnyDynamicFailures()`` added (just ignores failures from static analysis)
+-  ``SerializationTracer.trace()`` returns this for fluency.  In Kotlin this enables:
+
+
+---
+---
+
+# [0.6.0.2](https://github.com/davidsowerby/serialization-tracer/tree/0.6.0.2) (2018-05-24)
 
 ## Summary
 
@@ -186,47 +211,6 @@ Corrected Readme, '<' not showing
 
 Gradle / Maven downloads added to Readme
 
-
----
----
-
-# [0.1.0.0](https://github.com/davidsowerby/serialization-tracer/tree/0.1.0.0) (2018-04-23)
-
-## Summary
-
-- Usable
-- Unit tests pass for interface collections
-- Unit tests pass for concrete collections
-- emptyArrayListOfNonSerializableObject does not fail on static analysis
-- Initial commit
-
-
-## Issues closed
-   None
-
-## Detail
-
-Usable
-
-
----
-
-Unit tests pass for interface collections
-
-
----
-
-Unit tests pass for concrete collections
-
-
----
-
-emptyArrayListOfNonSerializableObject does not fail on static analysis
-
-
----
-
-Initial commit
 
 ---
 ---
